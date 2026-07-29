@@ -1,0 +1,12 @@
+from .home import render_page as render_home_page
+from .data_sources import render_page as render_data_sources_page
+from .power_query import render_page as render_power_query_page
+from .dashboard import render_page as render_dashboard_page
+from .visualization import render_page as render_visualization_page
+from .data_quality import render_page as render_data_quality_page
+from .ai_insights import render_page as render_ai_insights_page
+from .ai_chat import render_page as render_ai_chat_page
+from .forecasting import render_page as render_forecasting_page
+from .model_view import render_page as render_model_view_page
+from .reports import render_page as render_reports_page
+from .settings import render_page as render_settings_page
